@@ -1,4 +1,0 @@
-return (function()
-    -- Your protection check here
-    return true
-end)()
