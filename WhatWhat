@@ -1,0 +1,4 @@
+return (function()
+    -- bowbow
+    return true
+end)()
